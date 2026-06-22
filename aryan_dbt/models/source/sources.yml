@@ -1,6 +1,6 @@
 sources:
   - name: source
-    database: dbt_tutorial_dev
+    database: '{{ target.database }}'  # Changed from target.catalog to target.database
     schema: source
     tables:
       - name: fact_sales
@@ -10,4 +10,3 @@ sources:
       - name: dim_store
       - name: fact_returns   
       - name: items
-              
